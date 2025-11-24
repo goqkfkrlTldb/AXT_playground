@@ -169,3 +169,44 @@ input:focus, textarea:focus { outline: none; border-color: var(--blue); }
 .bot-stamp { font-size: 0.8rem; color: #666; display: flex; align-items: center; gap: 5px; margin-bottom: 10px;}
 .memo-content { font-size: 1.1rem; font-weight: bold; line-height: 1.4; }
 .memo-reaction { display: flex; justify-content: flex-end; margin-top: 15px; color: #888; font-size: 0.9rem; cursor: pointer;}
+
+/* ================= 로그인/회원가입 관련 스타일 추가 ================= */
+
+/* 1. 헤더 내 로그인 버튼 영역 (auth-nav) */
+/* 기존 header 스타일에 flex-wrap 추가하여 모바일 대응 */
+header { flex-wrap: wrap; gap: 20px; } 
+/* 네비게이션바와 분리하여 오른쪽 끝으로 배치 */
+.auth-nav { margin-left: auto; display: flex; gap: 10px; align-items: center;}
+.btn-login {
+    padding: 8px 20px; border: 2px solid var(--text-color); border-radius: 30px;
+    font-weight: 700; font-size: 0.9rem; transition: 0.3s; color: var(--text-color);
+    display: inline-block; /* a태그에 적용시 필요 */
+}
+.btn-login:hover { background: var(--text-color); color: white; transform: translateY(-2px); box-shadow: var(--shadow); }
+
+/* 모바일 화면에서 헤더 정렬 수정 */
+@media (max-width: 850px) {
+    header { justify-content: center; padding: 15px; }
+    nav { width: 100%; order: 3; /* 메뉴를 가장 아래로 */ margin-top: 15px;}
+    nav ul { justify-content: center; flex-wrap: wrap; gap: 10px; }
+    .auth-nav { margin-left: 0; order: 2; /* 로그인 버튼을 로고 옆으로 */ }
+}
+
+/* 2. 로그인/회원가입 페이지 전용 스타일 */
+.auth-container { max-width: 480px; margin: 60px auto; text-align: center; padding: 0 20px; }
+.auth-card { padding: 50px 40px; }
+.auth-logo { font-family: 'Nunito', sans-serif; font-size: 2rem; font-weight: 800; margin-bottom: 30px; color: var(--text-color); display: inline-block;}
+.auth-logo span { color: var(--blue); }
+
+.form-group { margin-bottom: 20px; text-align: left; }
+.form-label { display: block; font-weight: bold; margin-bottom: 8px; color: #555; font-size: 0.95rem;}
+/* 기존 input 스타일을 조금 더 다듬음 */
+.auth-input { 
+    background: #F9F9F9; border: 2px solid var(--gray-light); transition: 0.3s; padding: 15px;
+}
+.auth-input:focus { background: white; border-color: var(--blue); box-shadow: 0 0 0 4px var(--blue-light); }
+
+.auth-links { margin-top: 25px; font-size: 0.9rem; color: #888; display: flex; justify-content: center; gap: 15px;}
+.auth-links a { color: var(--text-color); font-weight: bold; border-bottom: 1px solid transparent; transition: 0.3s;}
+.auth-links a:hover { border-bottom-color: var(--text-color); }
+.divider { color: #ddd; }
