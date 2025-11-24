@@ -38,7 +38,7 @@
             <p>오프라인 랩실의 열기를 이곳에서 실시간으로 느껴보세요.</p>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 40px;">
+        <div class="dashboard-grid">
             
             <div class="card" style="border-color: var(--yellow-light); position: relative;">
                 <h2 style="font-size: 1.4rem; margin-bottom: 20px;">🌡️ 실시간 랩실 상황 <span class="badge" style="background: var(--yellow-light); color: #999000; position: absolute; top: 20px; right: 20px;">Live</span></h2>
@@ -53,7 +53,8 @@
                     </div>
                 </div>
                 <p style="text-align: center; margin-bottom: 10px; font-weight: bold; color: #555;">현재 자리 현황 (총 3명 열일 중!)</p>
-                <div style="display: flex; justify-content: center; gap: 15px; background: var(--yellow-light); padding: 20px; border-radius: var(--radius);">
+                
+                <div class="seat-map-mini">
                     <div class="seat" style="width: 40px; height: 40px; background: var(--orange-fire); color: white; border-radius: 10px; display: flex; justify-content: center; align-items: center; font-size: 1.2rem; box-shadow: 0 0 10px var(--orange-fire);">🔥</div>
                     <div class="seat" style="width: 40px; height: 40px; background: #DDD; border-radius: 10px; display: flex; justify-content: center; align-items: center; font-size: 1.2rem;">🪑</div>
                     <div class="seat" style="width: 40px; height: 40px; background: var(--orange-fire); color: white; border-radius: 10px; display: flex; justify-content: center; align-items: center; font-size: 1.2rem; box-shadow: 0 0 10px var(--orange-fire);">🔥</div>
